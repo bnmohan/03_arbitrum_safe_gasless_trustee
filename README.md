@@ -122,9 +122,9 @@ forge script script/Deploy.s.sol:DeployScript --rpc-url $ARBITRUM_SEPOLIA_RPC_UR
 ```bash
 # Serve frontend folder via HTTP
 cd frontend
-python3 -m http.server 8000
+python3 -m http.server 8003
 ```
-Open **[http://localhost:8000](http://localhost:8000)** in Google Chrome, connect MetaMask to Arbitrum Sepolia, and interact with the trustee panel!
+Open **[http://localhost:8003](http://localhost:8003)** in Google Chrome, connect MetaMask to Arbitrum Sepolia, and interact with the trustee panel!
 
 ---
 
